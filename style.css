@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at center, #1a0033, #000010, #000000);
+    color: white;
+    overflow-x: hidden;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(5px);
+}
+
+nav a {
+    color: #caa6ff;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px #caa6ff;
+}
+
+.hero-section {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    color: #e0c3ff;
+    text-shadow:
+        0 0 10px #c77dff,
+        0 0 20px #9d4edd,
+        0 0 40px #7b2cbf;
+}
+
+.hero-section p {
+    font-size: 20px;
+}
+
+.sparkle {
+    font-size: 30px;
+}
+
+.floating {
+    position: fixed;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+
+0% {
+transform: translateY(100vh);
+opacity: 0;
+}
+
+50% {
+opacity: 1;
+}
+
+100% {
+transform: translateY(-10vh);
+opacity: 0;
+}
+}.profile-img {
+
+    width: 200px;
+
+    margin-top: 20px;
+
+    border-radius: 20px;
+
+    border: 2px solid #9d4edd;
+
+    box-shadow:
+        0 0 20px #9d4edd,
+        0 0 40px #7b2cbf;
+
+    transition: 0.3s;
+
+}
+
+.profile-img:hover {
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 30px #c77dff,
+        0 0 60px #9d4edd;
+
+}
+.magic-text {
+
+    display: inline-block;
+
+    padding: 15px 25px;
+
+    border: 2px solid #9d4edd;
+
+    border-radius: 8px;
+
+    background: rgba(20, 0, 40, 0.5);
+
+    box-shadow:
+        0 0 10px #9d4edd,
+        0 0 20px #7b2cbf,
+        inset 0 0 8px #c77dff;
+
+    color: #ffffff;
+
+    text-shadow: 0 0 5px #c77dff;
+
+}
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    text-align: center;
+    padding: 15px;
+
+    background: rgba(10, 0, 30, 0.6);
+
+    box-shadow:
+        0 0 10px #9d4edd,
+        0 0 20px #7b2cbf;
+
+    backdrop-filter: blur(6px);
+
+    z-index: 999;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+
+
+
+
